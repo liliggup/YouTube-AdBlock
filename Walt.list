@@ -1,0 +1,12 @@
+# Walt (原 Wallet in Telegram) 分流规则 - Quantumult X 格式
+# 来源: fuyoapp/merry Surge/TelegramCrypto.list (2026-11-10), 仅取 Walt 部分转格式
+# 版本: v1 2026-12-22
+# 用法: 订阅后在圈X里 force-policy 到目标策略组
+
+HOST-SUFFIX,walletbot.me,Walt
+HOST-SUFFIX,wallettg.com,Walt
+HOST-SUFFIX,wallettg.net,Walt
+HOST-SUFFIX,walt.io,Walt
+HOST-SUFFIX,wallet.tg,Walt
+HOST,wallet.helpscoutdocs.com,Walt
+HOST,walletru.helpscoutdocs.com,Walt
