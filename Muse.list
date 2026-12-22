@@ -1,0 +1,7 @@
+# Muse (Meta AI) for Quantumult X
+# v1 2026-12-22 - domains verified from live QX request logs + muse.ai web
+# Usage: force-policy to your US policy group, e.g. force-policy=美国节点
+HOST-SUFFIX,muse.ai,Muse
+HOST-SUFFIX,meta.ai,Muse
+HOST,meta.graph.meta.com,Muse
+HOST,ar.graph.meta.com,Muse
