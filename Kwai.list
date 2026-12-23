@@ -1,0 +1,8 @@
+# Kwai (Kuaishou International) for Quantumult X
+# v1 2026-12-23 - core Kwai domains; verify hits in QX logs after first use
+# Usage: force-policy to your Brazil policy/node
+HOST-SUFFIX,kwai.com,Kwai
+HOST-SUFFIX,kwai.net,Kwai
+HOST-SUFFIX,kwai.net.br,Kwai
+HOST-SUFFIX,kwaishop.com,Kwai
+HOST-KEYWORD,kwai,Kwai
